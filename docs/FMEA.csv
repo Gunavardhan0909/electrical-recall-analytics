@@ -1,0 +1,8 @@
+process_step,failure_mode,effect,severity,occurrence,detection,priority,proposed_control,owner,evidence_needed,status
+Intake,Duplicate announcement merged as one event,New remedy overlooked,5,3,4,60,Preserve original plus revision relation,Data steward,Revision test record,Proposed
+Initial screen,Rank mistaken for safety urgency,Delayed escalation,5,2,5,50,Require immediate human safety disposition,Safety reviewer,Timestamp and escalation owner,Proposed
+Scope selection,Description omitted,Powered products missed,4,4,3,48,Full text glossary and independent negative review,Analyst,Adjudicated miss log,Proposed
+Weekly assignment,No overflow owner,Relevant item waits without review,5,3,4,60,Assign second reviewer at handoff,Quality lead,Overflow assignment register,Proposed
+Progress reporting,Blank rate treated as zero,Biased performance comparison,3,4,3,36,Report denominator and null status,Data steward,Null versus zero test,Proposed
+Reporting,Action join multiplies notices,Inflated KPI denominator,3,3,2,18,Use distinct notice count and verify bridge,BI analyst,SQL reconciliation,Proposed
+Deployment,Product mix shifts,Ranking quality declines,4,3,4,48,Compare weekly misses and periodically relabel,Model owner,Fresh labeled time window,Proposed

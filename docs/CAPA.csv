@@ -1,0 +1,7 @@
+action_id,evidence,immediate_correction,systemic_action,owner,due,verification,acceptance,status,evidence_reference,approved_by
+CA01,25-218 missed by short text,Review long description,Include descriptions and review all negatives,Analyst,Week 1,Check all 18 full-text misses,All misses have human disposition,Proposed,,
+CA02,25-065 follows 24-190,Flag prior remedy for review,Add version check to closure,Service lead,Week 2,Exercise all eight update cues,All linked or documented as unresolved,Proposed,,
+CA03,Five relevant cases beyond six slots,Name overflow reviewer,Add ownership gate to batch release,Quality lead,Week 1,Recheck deferred IDs weekly,No missing owner or disposition,Proposed,,
+CA04,23-727 blank and 24-109 zero,Preserve both values,Require completeness status for rate reporting,Data steward,Week 2,Compare against progress source,Null and zero stay distinct,Proposed,,
+CA05,23-130 and 23-794 wire connection wording,Record similar mechanism,Request traceable engineering evidence,Engineer,Week 4,Independent evidence review,Any unsupported cause remains open,Proposed,,
+CA06,Extra five assisted hits vs rules,Retain rules baseline,Run paired eight-week pilot,Quality manager,Week 8,Review all weeks and effort,Approve only with documented net benefit and controls satisfied,Proposed,,

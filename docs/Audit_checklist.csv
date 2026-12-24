@@ -1,0 +1,11 @@
+check_id,quality_theme,question,sample,expected_evidence,desk_review_result,operational_verification,assignee,date,record
+A01,Documented information,Can the analyst restore exact inputs?,Both raw files,Hashes equal manifest,Verified by build,Pending,,,
+A02,Data integrity,Do all releases have one decision?,1050 IDs,One label and unique ID,Verified by build,Pending,,,
+A03,Control of changes,Does a new remedy preserve the earlier record?,24-190 and 25-065,Two IDs and one linked group,Linked in study,Pending,,,
+A04,Monitoring,Does a blank remain distinct from zero?,23-727 and 24-109,Null and numeric zero,Verified by unit test,Pending,,,
+A05,Traceability,Are different offered actions retained?,23-794,One release with refund and replacement,Confirmed in SQL,Pending,,,
+A06,Competence,Did reviewers resolve classification differences?,July practice batch,Independent signed review records,No live records,Pending,,,
+A07,Process control,Is every deferred case owned?,All five deferred IDs,Assigned owner and completion time,No live records,Pending,,,
+A08,Corrective action,Are earlier dispositions reopened when necessary?,All eight update cues,Current remedy and reason for closure,Four links documented,Pending,,,
+A09,Internal audit,Was corrective effectiveness independently checked?,Every proposed CAPA,Verification and approval history,No completed CAPA,Pending,,,
+A10,Report integrity,Can the report be refreshed and filtered on Windows?,Four report pages,Native visual check and SQL agreement,Static checks only,Pending,,,
