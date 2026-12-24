@@ -1,0 +1,4 @@
+compared_with,additional_hits,weeks_better,weeks_tied,weeks_worse,p025,p975
+fifo,40,24,27,0,26.0,56.0
+rules,5,4,47,0,1.0,11.0
+model,7,6,45,0,2.0,13.0

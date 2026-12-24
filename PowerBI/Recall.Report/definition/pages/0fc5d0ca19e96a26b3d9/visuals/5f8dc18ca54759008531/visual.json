@@ -1,0 +1,192 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "5f8dc18ca54759008531",
+  "position": {
+    "x": 20,
+    "y": 427,
+    "width": 1238,
+    "height": 274,
+    "z": 7000,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Notices"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "Notices.Year",
+              "nativeQueryRef": "Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Notices"
+                    }
+                  },
+                  "Property": "Family"
+                }
+              },
+              "queryRef": "Notices.Family",
+              "nativeQueryRef": "Family"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Notices"
+                    }
+                  },
+                  "Property": "In scope"
+                }
+              },
+              "queryRef": "Notices.In scope",
+              "nativeQueryRef": "In scope"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Notices"
+                    }
+                  },
+                  "Property": "Heat or fire"
+                }
+              },
+              "queryRef": "Notices.Heat or fire",
+              "nativeQueryRef": "Heat or fire"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Notices"
+                    }
+                  },
+                  "Property": "Shock mentions"
+                }
+              },
+              "queryRef": "Notices.Shock mentions",
+              "nativeQueryRef": "Shock mentions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Notices"
+                    }
+                  },
+                  "Property": "Battery ingestion"
+                }
+              },
+              "queryRef": "Notices.Battery ingestion",
+              "nativeQueryRef": "Battery ingestion"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Notices"
+                    }
+                  },
+                  "Property": "Update cues"
+                }
+              },
+              "queryRef": "Notices.Update cues",
+              "nativeQueryRef": "Update cues"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F8FAFC'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Signal review   /   Flags may overlap'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#17344B'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

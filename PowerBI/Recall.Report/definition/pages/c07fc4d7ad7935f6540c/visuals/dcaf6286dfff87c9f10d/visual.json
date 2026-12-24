@@ -1,0 +1,192 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "dcaf6286dfff87c9f10d",
+  "position": {
+    "x": 20,
+    "y": 427,
+    "width": 1238,
+    "height": 274,
+    "z": 7000,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "Slots"
+                }
+              },
+              "queryRef": "Curve.Slots",
+              "nativeQueryRef": "Slots"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "Review count"
+                }
+              },
+              "queryRef": "Curve.Review count",
+              "nativeQueryRef": "Review count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "By date"
+                }
+              },
+              "queryRef": "Curve.By date",
+              "nativeQueryRef": "By date"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "By glossary"
+                }
+              },
+              "queryRef": "Curve.By glossary",
+              "nativeQueryRef": "By glossary"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "By glossary and score"
+                }
+              },
+              "queryRef": "Curve.By glossary and score",
+              "nativeQueryRef": "By glossary and score"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "Deferred cases"
+                }
+              },
+              "queryRef": "Curve.Deferred cases",
+              "nativeQueryRef": "Deferred cases"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "Heat deferred"
+                }
+              },
+              "queryRef": "Curve.Heat deferred",
+              "nativeQueryRef": "Heat deferred"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F8FAFC'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cards use six slots   /   Each row is an independent 2025 scenario'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#17344B'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

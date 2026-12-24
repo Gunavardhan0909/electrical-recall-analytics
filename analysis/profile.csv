@@ -1,0 +1,12 @@
+field,rows,blank,unique,cleaned_changes,max_len
+Recall Number,1050,0,1050,0,6
+Date,1050,0,166,0,18
+Name of product,1050,0,1019,1,214
+Recall Heading,1050,0,1049,3,255
+Hazard Description,1050,0,980,136,1097
+Description,1050,0,1050,501,11562
+Units,1050,4,838,97,207
+Incidents,1050,3,574,61,698
+Remedy,1050,0,1045,443,1478
+Manufactured In,1050,7,80,1,81
+Remedy Type,1050,3,18,0,33

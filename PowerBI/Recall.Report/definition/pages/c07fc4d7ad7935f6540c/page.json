@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "c07fc4d7ad7935f6540c",
+  "displayName": "03   Weekly capacity  |  2025",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

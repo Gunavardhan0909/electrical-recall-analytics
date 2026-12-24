@@ -1,0 +1,16 @@
+check,observed,expected,status
+source rows per manifest,10196,10196,PASS
+calendar window,1050,1050,PASS
+unique scope labels,1050,1050,PASS
+database integrity,ok,ok,PASS
+foreign key violations,0,0,PASS
+row migration,1050,1050,PASS
+remedy bridge,1145,1145,PASS
+missing remedy codes,3,3,PASS
+progress rows,35,35,PASS
+incorrect link directions,0,0,PASS
+matched correction count gaps,0,0,PASS
+score coverage,727,727,PASS
+scope total,314,314,PASS
+signal total,154,154,PASS
+test misses,1,1,PASS

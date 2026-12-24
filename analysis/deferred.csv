@@ -1,0 +1,6 @@
+notice_id,published,year,product,family,in_scope,heat_fire,followup,literal,glossary,score,model,combined,threshold,outcome,full_text,week_start,fifo_rank,rules_rank,assisted_rank,model_rank,fifo,rules,assisted
+25-143,2025-02-20,2025,Holosun Firearm Dot Sights,Personal electronics,1,0,0,0,1,0.31977017,0,1,0.1,Hit,1,2025-02-17,7,4,7,8,0,1,0
+25-214,2025-04-03,2025,Vivitar Blender Bottles,Kitchen,1,0,0,0,0,0.21145075,0,1,0.1,Hit,0,2025-03-31,11,11,8,8,0,0,0
+25-320,2025-06-05,2025,U and U+ Window Air Conditioners,Home and climate,1,0,0,0,0,0.3606655,1,1,0.1,Hit,0,2025-06-02,10,13,7,4,0,0,0
+25-398,2025-07-24,2025,LED Gloves,Toys and children,1,0,0,0,1,0.27045482,0,1,0.1,Hit,1,2025-07-21,6,3,7,8,1,1,0
+25-408,2025-07-24,2025,Pura 4 Smart Home Fragrance Diffusers with detachable covers,Home and climate,1,0,0,0,0,0.16096766,0,1,0.1,Hit,0,2025-07-21,14,14,12,12,0,0,0

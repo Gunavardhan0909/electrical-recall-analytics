@@ -1,0 +1,36 @@
+notice_id,mpr_date,affected,at_factory,at_distributor,at_retail,at_consumer,corrected,consumer_pct,total_pct,as_of,family,product,published,match_state,count_gap,rate_gap
+23-090,2023-01-12,2047.0,0.0,84.0,154.0,793.0,1031.0,0.44,0.5,2026-11-23,Outside,2019-2021 Honda Talon 1000 ROVs,2023-01-12,Outside scope,0.0,0.003664
+24-127,2024-02-22,60000.0,0.0,0.0,0.0,7269.0,7269.0,0.12,0.12,2026-11-23,Personal electronics,Awesafe Biometric Gun Safes,2024-02-22,Matched,0.0,0.00115
+24-128,2024-02-22,2240.0,0.0,0.0,0.0,196.0,196.0,0.0852678571428572,0.0852678571428572,2026-11-23,Personal electronics,MouTec brand Biometric Firearm Safes,2024-02-22,Matched,0.0,0.002232
+24-130,2024-02-22,33500.0,2287.0,58.0,1405.0,524.0,4274.0,0.0167731092436975,0.126835820895522,2026-11-23,Personal electronics,Bulldog Biometric Firearm Safes,2024-02-22,Matched,0.0,0.000746
+22-234,2022-09-29,1675.0,0.0,0.0,0.0,280.0,280.0,0.165,0.165,2026-11-23,,,,Outside years,0.0,0.002164
+23-022,2022-10-25,37000000.0,,,,,,0.0043,0.0654,2026-11-23,,,,Outside years,,
+22-221,2022-09-14,16872.0,,,,,,0.09,0.09,2026-11-23,,,,Outside years,,
+22-235,2022-09-29,15236.0,0.0,0.0,0.0,1085.0,1085.0,0.07,0.07,2026-11-23,,,,Outside years,0.0,0.001213
+24-065,2023-12-21,25000.0,0.0,0.0,0.0,1331.0,1331.0,0.04944,0.04944,2026-11-23,Mobility,Hover-1 Helix hoverboards (Camouflage and Galaxy colors only),2023-12-21,Matched,0.0,0.0038
+24-014,2023-10-26,124940.0,0.0,0.0,7360.0,2611.0,9971.0,0.0217470191809228,0.0790539458940291,2026-11-23,Outside,"Cosco Jump, Spin & Play Activity Centers",2023-10-26,Outside scope,0.0,0.000752
+23-716,2022-12-15,3300.0,0.0,0.0,0.0,67.0,67.0,0.0190909090909091,0.0190909090909091,2026-11-23,,,,Outside years,0.0,0.001212
+23-007,2022-10-13,21774.0,0.0,136.0,0.0,2210.0,2346.0,0.1,0.105,2026-11-23,,,,Outside years,0.0,0.002743
+24-011,2023-10-19,61000.0,,,,,,0.0664,0.12,2026-11-23,Personal electronics,Biometric Gun Safes,2023-10-19,Matched,,
+24-084,2024-01-18,583024.0,6963.0,0.0,0.0,10582.0,17545.0,0.0175661430973351,0.0268462361755262,2026-11-23,Outside,Upholstered Low Profile Standard and Platform Beds,2024-01-18,Outside scope,0.0,0.003247
+24-076,2024-01-04,46000.0,0.0,0.0,0.0,1862.0,1862.0,0.0394347826086956,0.0394347826086956,2026-11-23,Personal electronics,Therapist Select Percussion Personal Massagers,2024-01-04,Matched,0.0,0.001043
+23-059,2022-12-01,51735.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2026-11-23,,,,Outside years,0.0,0.0
+23-026,2022-10-27,192000.0,,,,,,0.186,0.2,2026-11-23,,,,Outside years,,
+23-727,2023-02-16,430.0,,,,,,,,2026-11-23,Mobility,Electric bicycles,2023-02-16,Matched,,
+24-129,2024-02-22,24820.0,,,,,,0.01,0.01,2026-11-23,Personal electronics,Machir Biometric Personal Safes,2024-02-22,Matched,,
+23-042,2022-11-10,174985.0,,,,,,0.48,0.57,2026-11-23,,,,Outside years,,
+23-201,2023-05-11,2429800.0,,,,,,0.3573,0.3375,2026-11-23,Tools and equipment,Peloton Bikes Model PL01,2023-05-11,Matched,,
+23-710,2022-11-17,172235.0,,,,,,0.54,0.53,2026-11-23,,,,Outside years,,
+23-751,2023-05-04,,,,,,,,,2026-11-23,Outside,Model Year 2022-2023 MATRYX RMK KHAOS and PRO Snowmobiles,2023-05-04,Outside scope,,
+24-740,2024-02-22,8936.0,,,,,,1.0,1.0,2026-11-23,Outside,Model Year 2022-2024 MATRYX Snowmobiles equipped with PATRIOT 650 and 850 Engines,2024-02-22,Outside scope,,
+23-780,2023-08-10,27200.0,,,,,,0.68,0.69,2026-11-23,Outside,Model Year 2021 RZR XP Turbo and RZR Turbo S Recreational Off-Road Vehicles,2023-08-10,Outside scope,,
+23-734,2023-03-16,,,,,,,,,2026-11-23,Outside,Model Years 2021-2023 Sportsman 450 and 570 All-Terrain Vehicles (ATVs),2023-03-16,Outside scope,,
+23-025,2022-10-27,8036.0,,,,,,0.39,0.64,2026-11-23,,,,Outside years,,
+23-258,2023-08-10,11474.0,,,,,,0.65,0.47,2026-11-23,Outside,"Polaris Off-Road Vehicles, Bobcat and Gravely Utility Vehicles, Fuel Pump Kits and Fuel Tank Assemblies",2023-08-10,Outside scope,,
+22-199,2022-08-11,31080.0,,,,,,0.33,0.33,2026-11-23,,,,Outside years,,
+23-080,2022-12-22,663486.0,,,,,,0.71,0.74,2026-11-23,,,,Outside years,,
+23-204,2023-05-18,5521749.0,612252.0,0.0,0.0,35874.0,648126.0,0.007305840089117071,0.117375853194341,2026-11-23,Outside,Threshold Glass Jar Candles,2023-05-18,Outside scope,0.0,1e-06
+24-023,2023-11-09,14671.0,,,,,,0.0683,0.0714,2026-11-23,Home and climate,Style Selections 42-inch-wide Infrared Quartz Electric Fireplaces,2023-11-09,Matched,,
+24-109,2024-02-08,1898761.0,,,,,,0.0,0.0,2026-11-23,Home and climate,"Steamfast, Vornado and Sharper Image-branded handheld garment steamers",2024-02-08,Matched,,
+23-238,2023-07-06,256845.0,0.0,0.0,330.0,64963.0,65293.0,0.29,0.25,2026-11-23,Power and charging,VRURC portable chargers,2023-07-06,Matched,0.0,0.004212
+24-702,2023-10-12,280.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2026-11-23,Outside,YourHealthToolkit 5-pound children’s weighted blankets,2023-10-12,Outside scope,0.0,0.0

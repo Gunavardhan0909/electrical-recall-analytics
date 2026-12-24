@@ -1,0 +1,23 @@
+{
+  "cutoff": 0.1,
+  "test_average_precision": 0.8926413303122473,
+  "test_without_exact_train_name_matches": {
+    "total": 421,
+    "relevant": 138,
+    "priority": 370,
+    "hits": 137,
+    "missed": 1,
+    "extra": 233,
+    "other_correct": 50,
+    "sensitivity": 0.9927536231884058,
+    "precision": 0.37027027027027026,
+    "share": 0.8788598574821853,
+    "lo": 0.9600963092363003,
+    "hi": 0.9987197221677447
+  },
+  "raw": 10196,
+  "window": 1050,
+  "reviewed": 314,
+  "mixed": 14,
+  "tests": 15
+}
