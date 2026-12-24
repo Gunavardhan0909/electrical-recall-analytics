@@ -1,0 +1,387 @@
+[
+  {
+    "A": "MPR Information for Recalls Announced on or after August 1, 2022\nNOTE: THIS EXCEL SPREADSHEET CONTAINS THE MOST UP-TO-DATE DATA AS OF November 23, 2026 "
+  },
+  {
+    "A": "* Total cumulative corrections for products with consumers as a percentage of total products with consumers affected by recall. \n\n**Total cumulative corrections for the recall as a percentage of total products affected by the recall.\n\nNote: Recalls may be voluntary. Information is unavailable for the blank fields for reasons including that the information is not yet due from the firm, has not yet been provided by the firm, is being processed by CPSC, or is barred from disclosure under Commission laws and regulations. For the first asterisk above, the number of products consumers currently have in their possession and had in their possession at the time of the recall may be less than \u201ctotal products with consumers affected by recall.\u201d Over time, consumers may no longer have the recalled products in their possession, and therefore the products may be unavailable for correction.",
+    "E": "`"
+  },
+  {
+    "A": "PRESS RELEASE NUMBER",
+    "C": "PRESS RELEASE LINK",
+    "D": "PRESS RELEASE DATE",
+    "E": "NUMBER OF PRODUCTS RECALLED",
+    "F": "NUMBER OF PRODUCTS CORRECTED MANUFACTURER LEVEL",
+    "G": "NUMBER OF PRODUCTS CORRECTED DISTRIBUTOR LEVEL",
+    "H": "NUMBER OF PRODUCTS CORRECTED RETAILER LEVEL",
+    "I": "NUMBER OF PRODUCTS CORRECTED CONSUMER  LEVEL",
+    "J": "TOTAL  CORRECTED",
+    "K": "PERCENT OF PRODUCTS CORRECTED CONSUMER LEVEL*",
+    "L": "TOTAL PERCENT CORRECTED**"
+  },
+  {
+    "A": "23-090",
+    "C": "American Honda Expands Recall of Honda Talon 1000 ROVs Due to Crash and Injury Hazards | CPSC.gov",
+    "D": "44938",
+    "E": "2047",
+    "F": "0",
+    "G": "84",
+    "H": "154",
+    "I": "793",
+    "J": "1031",
+    "K": "0.44",
+    "L": "0.5"
+  },
+  {
+    "A": "24-127",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-127",
+    "C": "Biometric Gun Safes Recalled Due to Serious Injury Hazard and Risk of Death; Imported by Awesafe | CPSC.gov",
+    "D": "45344",
+    "E": "60000",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "7269",
+    "J": "7269",
+    "K": "0.12",
+    "L": "0.12"
+  },
+  {
+    "A": "24-128",
+    "B": "Biometric Gun Safes Recalled Due to Serious Injury Hazard and Risk of Death; Sold Exclusively on Amazon.com by BBRKIN | CPSC.gov",
+    "C": "Biometric Gun Safes Recalled Due to Serious Injury Hazard and Risk of Death; Sold Exclusively on Amazon.com by BBRKIN | CPSC.gov",
+    "D": "45344",
+    "E": "2240",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "196",
+    "J": "196",
+    "K": "8.5267857142857201E-2",
+    "L": "8.5267857142857201E-2"
+  },
+  {
+    "A": "24-130",
+    "B": "Bulldog Cases Recalls Biometric Gun Safes Due to Serious Injury Hazard and Risk of Death | CPSC.gov",
+    "C": "Bulldog Cases Recalls Biometric Gun Safes Due to Serious Injury Hazard and Risk of Death | CPSC.gov",
+    "D": "45344",
+    "E": "33500",
+    "F": "2287",
+    "G": "58",
+    "H": "1405",
+    "I": "524",
+    "J": "4274",
+    "K": "1.6773109243697501E-2",
+    "L": "0.12683582089552201"
+  },
+  {
+    "A": "22-234",
+    "C": "Cambridge Elevating Residential Elevators Recalled Due to Child Entrapment Hazard; Risk of Serious Injury or Death to Young Children | CPSC.gov",
+    "D": "9/29/2022",
+    "E": "1675",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "280",
+    "J": "280",
+    "K": "0.16500000000000001",
+    "L": "0.16500000000000001"
+  },
+  {
+    "A": "23-022",
+    "C": "Clorox\u00ae Recalls Pine-Sol\u00ae Scented Multi-Surface Cleaners, CloroxPro\u00ae Pine-Sol\u00ae All Purpose Cleaners, and Clorox\u00ae Professional\u2122 Pine-Sol\u00ae Lemon Fresh Cleaners Due to Risk of Exposure to Bacteria | CPSC.gov",
+    "D": "44859",
+    "E": "37000000",
+    "K": "4.3E-3",
+    "L": "6.54E-2"
+  },
+  {
+    "A": "22-221",
+    "C": "CPSC, thyssenkrupp Access Corp. Settle Lawsuit: Firm to Conduct Recall to Inspect Home Elevators Due to Entrapment Hazard Posing Risk of Serious Injury or Death to Children; One Child Death Reported | CPSC.gov",
+    "D": "9/14/2022",
+    "E": "16872",
+    "K": "0.09",
+    "L": "0.09"
+  },
+  {
+    "A": "22-235",
+    "C": "Custom Elevator Recalls Residential Elevators Due to Child Entrapment Hazard; Risk of Serious Injury or Death to Young Children; One Death Reported | CPSC.gov",
+    "D": "9/29/2022",
+    "E": "15236",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "1085",
+    "J": "1085",
+    "K": "7.0000000000000007E-2",
+    "L": "7.0000000000000007E-2"
+  },
+  {
+    "A": "24-065",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-065",
+    "C": "DGL Group Recalls Hover-1 Helix Hoverboards Due to Fire Hazard | CPSC.gov",
+    "D": "45281",
+    "E": "25000",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "1331",
+    "J": "1331",
+    "K": "4.9439999999999998E-2",
+    "L": "4.9439999999999998E-2"
+  },
+  {
+    "A": "24-014",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-014",
+    "C": "Dorel Juvenile Group Recalls Cosco Jump, Spin & Play Activity Centers Due to Fall and Injury Hazards; Sold Exclusively at Walmart | CPSC.gov",
+    "D": "45225",
+    "E": "124940",
+    "F": "0",
+    "G": "0",
+    "H": "7360",
+    "I": "2611",
+    "J": "9971",
+    "K": "2.17470191809228E-2",
+    "L": "7.9053945894029101E-2"
+  },
+  {
+    "A": "23-716",
+    "C": "E-Bikes Recalled Due to Fire and Burn Hazards; Distributed by Gyroor (Recall Alert) | CPSC.gov",
+    "D": "44910",
+    "E": "3300",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "67",
+    "J": "67",
+    "K": "1.9090909090909099E-2",
+    "L": "1.9090909090909099E-2"
+  },
+  {
+    "A": "23-007",
+    "C": "E-Bikes Recalled Due to Fire, Explosion and Burn Hazards; Distributed by Ancheer | CPSC.gov",
+    "D": "10/13/2022",
+    "E": "21774",
+    "F": "0",
+    "G": "136",
+    "H": "0",
+    "I": "2210",
+    "J": "2346",
+    "K": "0.1",
+    "L": "0.105"
+  },
+  {
+    "A": "24-011",
+    "B": "https://www.cpsc.gov/Recalls/2024/Fortress-Safe-Announces-Recall-of-Biometric-Gun-Safes-Due-to-Serious-Injury-Hazard-and-Risk-of-Death-One-Death-Reported",
+    "C": "Fortress Safe Announces Recall of Biometric Gun Safes Due to Serious Injury Hazard and Risk of Death; One Death Reported | CPSC.gov",
+    "D": "45218",
+    "E": "61000",
+    "K": "6.6400000000000001E-2",
+    "L": "0.12"
+  },
+  {
+    "A": "24-084",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-084",
+    "C": "Home Design Recalls Upholstered Low Profile Standard and Platform Beds Due to Fall and Injury Hazards | CPSC.gov",
+    "D": "45309",
+    "E": "583024",
+    "F": "6963",
+    "G": "0",
+    "H": "0",
+    "I": "10582",
+    "J": "17545",
+    "K": "1.7566143097335101E-2",
+    "L": "2.68462361755262E-2"
+  },
+  {
+    "A": "24-076",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-076",
+    "C": "Homedics Recalls Massagers Due to Fire and Burn Hazards | CPSC.gov",
+    "D": "45295",
+    "E": "46000",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "1862",
+    "J": "1862",
+    "K": "3.9434782608695602E-2",
+    "L": "3.9434782608695602E-2"
+  },
+  {
+    "A": "23-059",
+    "C": "JBR Solutions Recalls Aduro Surge Protectors Due to Shock and Fire Hazards | CPSC.gov",
+    "D": "44896",
+    "E": "51735",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "0",
+    "J": "0",
+    "K": "0",
+    "L": "0"
+  },
+  {
+    "A": "23-026",
+    "C": "Johnson Health Tech Trading Recalls Horizon Fitness Treadmills Due to Fall Hazard | CPSC.gov",
+    "D": "44861",
+    "E": "192000",
+    "K": "0.186",
+    "L": "0.2"
+  },
+  {
+    "A": "23-727",
+    "C": "Linus Bike Recalls Electric Bicycles Due to Crash Hazard (Recall Alert) | CPSC.gov",
+    "D": "44973",
+    "E": "430"
+  },
+  {
+    "A": "24-129",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-129",
+    "C": "Machir Recalls Biometric Personal Safes Due to Serious Injury Hazard and Risk of Death | CPSC.gov",
+    "D": "45344",
+    "E": "24820",
+    "K": "0.01",
+    "L": "0.01"
+  },
+  {
+    "A": "23-042",
+    "C": "Mockingbird Recalls Single-to-Double Strollers Due to Fall Hazard | CPSC.gov",
+    "D": "44875",
+    "E": "174985",
+    "K": "0.48",
+    "L": "0.56999999999999995"
+  },
+  {
+    "A": "23-201",
+    "C": "Peloton Recalls Two Million Exercise Bikes Due to Fall and Injury Hazards | CPSC.gov",
+    "D": "45057",
+    "E": "2429800",
+    "K": "0.35730000000000001",
+    "L": "0.33750000000000002"
+  },
+  {
+    "A": "23-710",
+    "C": "Polaris Industries Recalls MATRYX, AXYS and Pro-Ride Snowmobiles Due to Fire Hazard (Recall Alert) | CPSC.gov",
+    "D": "44882",
+    "E": "172235",
+    "K": "0.54",
+    "L": "0.53"
+  },
+  {
+    "A": "23-751",
+    "C": "Polaris Recalls MATRYX RMK KHAOS and PRO Snowmobiles Due to Fire Injury Hazard (Recall Alert) | CPSC.gov",
+    "D": "45050"
+  },
+  {
+    "A": "24-740",
+    "B": "https://www.cpsc.gov/Recalls/2024/Polaris-Recalls-MATRYX-Snowmobiles-Equipped-with-PATRIOT-650-and-850-Engines-Due-to-Injury-Hazard-Recall-Alert",
+    "C": "Polaris Recalls MATRYX Snowmobiles Equipped with PATRIOT 650 and 850 Engines Due to Injury Hazard (Recall Alert) | CPSC.gov",
+    "D": "45344",
+    "E": "8936",
+    "K": "1",
+    "L": "1"
+  },
+  {
+    "A": "23-780",
+    "C": "Polaris Recalls RZR XP Turbo and Turbo S Recreational Off-Road Vehicles Due to Fire and Injury Hazards (Recall Alert) | CPSC.gov",
+    "D": "45148",
+    "E": "27200",
+    "K": "0.68",
+    "L": "0.69"
+  },
+  {
+    "A": "23-734",
+    "C": "Polaris Recalls Sportsman All-Terrain Vehicles Due to Fire and Crash Hazards (Recall Alert) | CPSC.gov",
+    "D": "45001"
+  },
+  {
+    "A": "23-025",
+    "C": "Radio Flyer Recalls Cyberquad for Kids, Due to Violations of Federal Safety Standard for All-Terrain Vehicles (ATVs) and Risk of Injury; Sold Exclusively Online by Tesla | CPSC.gov",
+    "D": "44861",
+    "E": "8036",
+    "K": "0.39",
+    "L": "0.64"
+  },
+  {
+    "A": "23-258",
+    "C": "Recall of Polaris Off-Road Vehicles, Bobcat Utility Vehicles, Gravely Utility Vehicles, and Fuel Pump Kits and Fuel Tank Assemblies Due to Fire Hazard | CPSC.gov",
+    "D": "45148",
+    "E": "11474",
+    "K": "0.65",
+    "L": "0.47"
+  },
+  {
+    "A": "22-199",
+    "C": "Residential Elevators Recalls Home Elevators Due to Child Entrapment Hazard; Risk of Serious Injury or Death to Young Children | CPSC.gov",
+    "D": "8/11/2022",
+    "E": "31080",
+    "K": "0.33",
+    "L": "0.33"
+  },
+  {
+    "A": "23-080",
+    "C": "Samsung Recalls Top-Load Washing Machines Due to Fire Hazard; Software Repair Available | CPSC.gov",
+    "D": "44917",
+    "E": "663486",
+    "K": "0.71",
+    "L": "0.74"
+  },
+  {
+    "A": "23-204",
+    "C": "Target Recalls Nearly Five Million Threshold Candles Due to Laceration and Burn Hazards; Sold Exclusively at Target | CPSC.gov",
+    "D": "45064",
+    "E": "5521749",
+    "F": "612252",
+    "G": "0",
+    "H": "0",
+    "I": "35874",
+    "J": "648126",
+    "K": "7.3058400891170706E-3",
+    "L": "0.117375853194341"
+  },
+  {
+    "A": "24-023",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-023",
+    "C": "Twin-Star International Recalls Infrared Quartz Electric Fireplaces Due to Fire Hazard; Sold Exclusively at Lowe\u2019s | CPSC.gov",
+    "D": "45239",
+    "E": "14671",
+    "K": "6.83E-2",
+    "L": "7.1400000000000005E-2"
+  },
+  {
+    "A": "24-109",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-109",
+    "C": "Vornado Recalls Two Million Handheld Garment Steamers Due to Serious Burn Hazard | CPSC.gov",
+    "D": "45330",
+    "E": "1898761",
+    "K": "0",
+    "L": "0"
+  },
+  {
+    "A": "23-238",
+    "C": "VRURC Portable Chargers Recalled Due to Fire Hazard; Sold Exclusively on Amazon.com by VRURC; Caught Fire on Commercial Flight | CPSC.gov",
+    "D": "45113",
+    "E": "256845",
+    "F": "0",
+    "G": "0",
+    "H": "330",
+    "I": "64963",
+    "J": "65293",
+    "K": "0.28999999999999998",
+    "L": "0.25"
+  },
+  {
+    "A": "24-702",
+    "B": "http://www.cpsc.gov/Recalls/Product/24-702",
+    "C": "YourHealthToolkit Recalls Children\u2019s Weighted Blankets Due to Asphyxiation Hazard; Sold Exclusively on Amazon.com (Recall Alert) | CPSC.gov",
+    "D": "45211",
+    "E": "280",
+    "F": "0",
+    "G": "0",
+    "H": "0",
+    "I": "0",
+    "J": "0",
+    "K": "0",
+    "L": "0"
+  }
+]

@@ -1,0 +1,5 @@
+*.csv -text
+*.json -text
+*.sqlite binary
+*.xlsx binary
+*.gz binary
