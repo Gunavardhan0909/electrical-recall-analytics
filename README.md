@@ -25,7 +25,10 @@ The incremental gain over rules was concentrated in four of 51 active weeks. The
 4. Use the [practice batch](examples/July21/review.csv) with the [quality playbook](docs/Quality_playbook.md). The [five deferred notices](analysis/deferred.csv) are important tests for a human reviewer.
 5. On Windows, open the [Power BI project](PowerBI/Recall.pbip) inside its complete folder. [Refresh and test instructions](PowerBI/README.md) include the expected numbers. Desktop rendering and refresh await a Windows test.
 
-## Interactive Python lab\n\nOpen [Recall_Lab.ipynb](Recall_Lab.ipynb) for a worked SQL and Python session with saved results. To run the cells locally, activate the environment below, install the optional packages with python -m pip install -r requirements-notebook.txt and start jupyter lab. The final exercise shows that three of the five extra hits over glossary rules came in December.\n
+## Interactive Python lab
+
+Open [Recall_Lab.ipynb](Recall_Lab.ipynb) for a worked SQL and Python session with saved results. To run the cells locally, activate the environment below, install the optional packages with python -m pip install -r requirements-notebook.txt and start jupyter lab. The final exercise shows that three of the five extra hits over glossary rules came in December.
+
 ## Reproduce the release
 
 Use a terminal in this folder with Python 3.12. The commands below are for macOS or Linux. A Windows user can run the same scripts with the virtual environment's python.exe. The database, Excel workbook, report and exported results are already included.
