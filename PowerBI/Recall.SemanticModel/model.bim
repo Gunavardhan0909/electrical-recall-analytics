@@ -283,33 +283,48 @@
         "measures": [
           {
             "name": "By date",
-            "expression": "MAX(Curve[ByDate])",
+            "expression": "IF(HASONEVALUE(Curve[Slots]), MAX(Curve[ByDate]))",
             "formatString": "#,0"
           },
           {
             "name": "By glossary",
-            "expression": "MAX(Curve[ByRules])",
+            "expression": "IF(HASONEVALUE(Curve[Slots]), MAX(Curve[ByRules]))",
             "formatString": "#,0"
           },
           {
             "name": "By glossary and score",
-            "expression": "MAX(Curve[Assisted])",
+            "expression": "IF(HASONEVALUE(Curve[Slots]), MAX(Curve[Assisted]))",
             "formatString": "#,0"
           },
           {
             "name": "Deferred cases",
-            "expression": "MAX(Curve[Overflow])",
+            "expression": "IF(HASONEVALUE(Curve[Slots]), MAX(Curve[Overflow]))",
             "formatString": "#,0"
           },
           {
             "name": "Heat deferred",
-            "expression": "MAX(Curve[ThermalOverflow])",
+            "expression": "IF(HASONEVALUE(Curve[Slots]), MAX(Curve[ThermalOverflow]))",
             "formatString": "#,0"
           },
           {
             "name": "Review count",
-            "expression": "MAX(Curve[Reviews])",
+            "expression": "IF(HASONEVALUE(Curve[Slots]), MAX(Curve[Reviews]))",
             "formatString": "#,0"
+          },
+          {
+            "name": "Scenario coverage",
+            "expression": "VAR Population = CALCULATE([Eligible in 2025], REMOVEFILTERS()) RETURN DIVIDE([By glossary and score], Population)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Minimum slots at 95%",
+            "expression": "VAR Population = CALCULATE([Eligible in 2025], REMOVEFILTERS()) RETURN IF(Population > 0, MINX(FILTER(ALL(Curve), DIVIDE(Curve[Assisted], Population) >= 0.95), Curve[Slots]))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Marginal hit share",
+            "expression": "VAR SlotCount = SELECTEDVALUE(Curve[Slots]) VAR PriorSlot = FILTER(ALL(Curve), Curve[Slots] = SlotCount - 1) VAR ExtraHits = [By glossary and score] - MAXX(PriorSlot, Curve[Assisted]) VAR ExtraReviews = [Review count] - MAXX(PriorSlot, Curve[Reviews]) RETURN IF(SlotCount > 1 && COUNTROWS(PriorSlot) = 1 && ExtraReviews > 0, DIVIDE(ExtraHits, ExtraReviews))",
+            "formatString": "0.0%"
           }
         ],
         "partitions": [
@@ -387,12 +402,12 @@
           },
           {
             "name": "Total share",
-            "expression": "MAX(Progress[ReportedRate])",
+            "expression": "IF(HASONEVALUE(Progress[ID]), MAX(Progress[ReportedRate]))",
             "formatString": "0.0%"
           },
           {
             "name": "Consumer share",
-            "expression": "MAX(Progress[ConsumerRate])",
+            "expression": "IF(HASONEVALUE(Progress[ID]), MAX(Progress[ConsumerRate]))",
             "formatString": "0.0%"
           }
         ],

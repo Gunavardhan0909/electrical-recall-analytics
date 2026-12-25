@@ -112,6 +112,34 @@
               },
               "queryRef": "Curve.Heat deferred",
               "nativeQueryRef": "Heat deferred"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "Scenario coverage"
+                }
+              },
+              "queryRef": "Curve.Scenario coverage",
+              "nativeQueryRef": "Scenario coverage"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Curve"
+                    }
+                  },
+                  "Property": "Marginal hit share"
+                }
+              },
+              "queryRef": "Curve.Marginal hit share",
+              "nativeQueryRef": "Marginal hit share"
             }
           ]
         }
@@ -162,7 +190,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Cards use six slots   /   Each row is an independent 2025 scenario'"
+                  "Value": "'Six-slot cards   /   Marginal share compares each row with one fewer weekly slot'"
                 }
               }
             },

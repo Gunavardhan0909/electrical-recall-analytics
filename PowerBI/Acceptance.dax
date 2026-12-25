@@ -1,0 +1,21 @@
+// Run in DAX query view on the refreshed recall model, without editing its measures.
+EVALUATE
+ROW(
+    "Minimum weekly slots for 95%", [Minimum slots at 95%],
+    "Blank with all scenarios", ISBLANK([Review count]),
+    "Blank with two scenarios", ISBLANK(CALCULATE([By glossary and score], Curve[Slots] IN { 6, 7 })),
+    "Blank across mixed rates", ISBLANK([Total share]) && ISBLANK([Consumer share]),
+    "No prior slot at one", ISBLANK(CALCULATE([Marginal hit share], Curve[Slots] = 1)),
+    "Fixed six hit check", [Assisted hits] = CALCULATE([By glossary and score], Curve[Slots] = 6),
+    "Eligible notice count", [Eligible in 2025]
+)
+EVALUATE
+SUMMARIZECOLUMNS(
+    Curve[Slots],
+    "Used", [Review count],
+    "Relevant", [By glossary and score],
+    "Deferred", [Deferred cases],
+    "Coverage", [Scenario coverage],
+    "Marginal share", [Marginal hit share]
+)
+ORDER BY Curve[Slots]

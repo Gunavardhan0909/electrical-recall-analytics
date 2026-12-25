@@ -42,6 +42,31 @@ def project():
     'Progress':{'Matched records':'COUNTROWS(Progress)','With a rate':'COUNT(Progress[ReportedRate])','With counts':'COUNT(Progress[Corrected])',
     'Rate coverage':'DIVIDE([With a rate],[In scope])','Total share':'MAX(Progress[ReportedRate])','Consumer share':'MAX(Progress[ConsumerRate])'},
     'Actions':{'Notices by action':'DISTINCTCOUNT(Actions[ID])'},'Updates':{'Linked revisions':'COUNTROWS(Updates)'}}
+    # A total across independent scenarios or unrelated remedy denominators is meaningless.
+    for label, expr in list(measures['Curve'].items()):
+        measures['Curve'][label] = f"IF(HASONEVALUE(Curve[Slots]), {expr})"
+    for label in ('Total share', 'Consumer share'):
+        expr = measures['Progress'][label]
+        measures['Progress'][label] = f"IF(HASONEVALUE(Progress[ID]), {expr})"
+    measures['Curve'].update({
+        'Scenario coverage': (
+            "VAR Population = CALCULATE([Eligible in 2025], REMOVEFILTERS()) "
+            "RETURN DIVIDE([By glossary and score], Population)"
+        ),
+        'Minimum slots at 95%': (
+            "VAR Population = CALCULATE([Eligible in 2025], REMOVEFILTERS()) "
+            "RETURN IF(Population > 0, MINX(FILTER(ALL(Curve), "
+            "DIVIDE(Curve[Assisted], Population) >= 0.95), Curve[Slots]))"
+        ),
+        'Marginal hit share': (
+            "VAR SlotCount = SELECTEDVALUE(Curve[Slots]) "
+            "VAR PriorSlot = FILTER(ALL(Curve), Curve[Slots] = SlotCount - 1) "
+            "VAR ExtraHits = [By glossary and score] - MAXX(PriorSlot, Curve[Assisted]) "
+            "VAR ExtraReviews = [Review count] - MAXX(PriorSlot, Curve[Reviews]) "
+            "RETURN IF(SlotCount > 1 && COUNTROWS(PriorSlot) = 1 && ExtraReviews > 0, "
+            "DIVIDE(ExtraHits, ExtraReviews))"
+        ),
+    })
     data={name:json.loads(t.to_json(orient='records',force_ascii=False,double_precision=12)) for name,t in tables.items()}
     save(Path('data/bi_snapshot.json'),data)
     pb=Path('PowerBI');sm=pb/'Recall.SemanticModel';rr=pb/'Recall.Report';root=rr/'definition'
@@ -110,7 +135,7 @@ def project():
     cards('Pilot.Reviews used','Pilot.Eligible in 2025','Pilot.Assisted hits','Pilot.Deferred')
     chart(0,'Relevant notices reached by weekly slot limit','Curve.Slots',['Curve.By date','Curve.By glossary','Curve.By glossary and score'],'lineChart',True)
     chart(1,'Overflow by weekly slot limit','Curve.Slots',['Curve.Deferred cases','Curve.Heat deferred'],'lineChart',True)
-    table('Cards use six slots   /   Each row is an independent 2025 scenario',['Curve.Slots','Curve.Review count','Curve.By date','Curve.By glossary','Curve.By glossary and score','Curve.Deferred cases','Curve.Heat deferred'])
+    table('Six-slot cards   /   Marginal share compares each row with one fewer weekly slot',['Curve.Slots','Curve.Review count','Curve.By date','Curve.By glossary','Curve.By glossary and score','Curve.Deferred cases','Curve.Heat deferred','Curve.Scenario coverage','Curve.Marginal hit share'])
     page('04   Corrective action  |  Coverage')
     cards('Progress.Matched records','Progress.With a rate','Progress.With counts','Progress.Rate coverage')
     chart(0,'Offered actions   /   One notice can have several','Actions.Remedy',['Actions.Notices by action'])

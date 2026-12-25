@@ -44,7 +44,7 @@ Run python src/build.py. It creates a temporary SQLite database, enables foreign
 
 ## 9. Reconcile the migration
 
-Open analysis/qa.csv and run python -m unittest discover -s tests -v after the full build. Verify 15 gates and 10 tests. The negative fixtures use duplicate IDs, malformed dates, invalid references and bad keys. Inspect the exception before accepting any future change to expected totals. The test suite compares SQLite to Parquet and every one of the 15 Excel capacity rows to SQL. It also checks the Power BI payload and visual bindings.
+Open analysis/qa.csv and run python -m unittest discover -s tests -v after the full build. Verify 15 gates and 13 tests. The negative fixtures use duplicate IDs, malformed dates, invalid references and bad keys. Inspect the exception before accepting any future change to expected totals. The test suite compares SQLite to Parquet and every one of the 15 Excel capacity rows to SQL. It also checks the Power BI payload and visual bindings.
 
 ## 10. Explore in SQL
 

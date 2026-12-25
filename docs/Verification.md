@@ -5,7 +5,7 @@ Release 1 · 24 December 2026 · Independent technical checks
 | Item | Result |
 | --- | --- |
 | Source inputs | Two SHA-256 digests verified. Review register matched 1,050 IDs and the original product names |
-| Pipeline | 15 checks passed in analysis/qa.csv. Ten tests passed in tests/test_release.py including negative fixtures, migration and report checks |
+| Pipeline | 15 checks passed in analysis/qa.csv. Ten tests passed in tests/test_release.py including negative fixtures, migration and report checks. Three more tests verify the capacity calculations and model definitions in tests/test_capacity.py |
 | Excel | Saved workbook reopened in the spreadsheet calculation engine. Weekly limits 4, 6, 7, 12 and 15 returned assisted hits 121, 133, 136, 138 and 138. The default is 6. All 15 cached scenario rows matched SQL. Formula and worksheet order checks passed. Native Microsoft Excel was not launched |
 | Power BI | Four pages, 28 visuals and six imported tables. Embedded data, relationship references, visual fields and page bounds checked. Native Power BI Desktop refresh and rendering pending |
 | Python lab | All seven code cells executed in sequence against SQLite. Two charts rendered. Notebook outputs retained |
