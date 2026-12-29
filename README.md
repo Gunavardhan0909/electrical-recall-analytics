@@ -17,6 +17,10 @@ The incremental gain over rules was concentrated in four of 51 active weeks. The
 
 ![Relevant notices reached by three scheduling rules as capacity increases](docs/coverage.png)
 
+## Who lost a review slot?
+
+The [paired comparison](VERSIONS.md) shows seven relevant notices moving into the first batch and two dropping out. Review both displaced IDs before choosing a scheduling rule.
+
 ## Where to start
 
 1. Read the [five-page decision brief](outputs/Recall_Decision_Brief.pdf). Trace the Yoto remedy change on page 4.
