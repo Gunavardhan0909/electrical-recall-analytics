@@ -13,3 +13,9 @@ At six weekly slots, only four weeks improved on total relevant hits and none wo
 [SQL](sql/lift.sql) pairs selections on the same weekly population. [Python](src/lift.py) resamples the 51 complete groups of observations by week, with replacement, 5,000 times per capacity. Every resample keeps both rankings together and recomputes the total relevant denominator. The six-slot difference is 3.62 percentage points. The central 95% of simulated differences spans 0.68 to 7.63 points.
 
 This descriptive interval treats active weeks as exchangeable. It cannot capture unobserved future product mixes, adjudication errors, serial dependence or the choice of a favored capacity after viewing the results. [All 15 comparisons](analysis/paired_lift.csv) are retained. Use **python run.py** in the configured environment to reproduce them.
+
+## v2.1 · Test the definition with two people
+
+[The paired analysis](https://github.com/Gunavardhan0909/electrical-recall-analytics/tree/72b8718) relies on historical project labels. A person could disagree with the scope decision even if the SQL and ranking are correct.
+
+The [review pilot](review_pilot/README.md) prepares two independently ordered files for each of two disjoint batches. It rejects incomplete worksheets and measures agreement and review time. The scoring program has passed synthetic checks. Real reviewers have yet to run the exercise. No result from this step is included in the reported 2025 performance.

@@ -19,7 +19,7 @@ The incremental gain over rules was concentrated in four of 51 active weeks. The
 
 ## Who lost a review slot?
 
-The [paired comparison](VERSIONS.md) shows seven relevant notices moving into the first batch and two dropping out. Review both displaced IDs before choosing a scheduling rule.
+The [paired comparison](VERSIONS.md) shows seven relevant notices moving into the first batch and two dropping out. Review both displaced IDs before choosing a scheduling rule. The [two-person pilot](review_pilot/README.md) tests whether readers agree on scope.
 
 ## Where to start
 
